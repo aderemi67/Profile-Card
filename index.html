@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <article
+        aria-details="test-profile-card"
+        class="card"
+        >
+
+        <!-- Header -->
+          <h2 data-testid="test-user-name" class="header">
+            Aderemi Azeez
+          </h2>
+
+
+        <!-- Avatar-->
+         <figure>
+         <img
+         src="image/aderemi.jpg"
+         alt="portrait of Aderemi Azeez"
+         data-testid="test-user-avatar"
+         class="avatar"
+         />
+         <figcaption>Frontend Developer</figcaption>
+          </figure>
+         
+          <!-- Bio -->
+           <p data-testid="test-user-bio" class="paragraph">
+            Frontend Developer passionate about building responsive and accessible web applications.
+           </p>
+
+           <!-- Time -->
+            <p>
+                Current Time: 
+                <span data-testid="test-user-time" id="time"
+                aria-live="polite"></span>
+            </p>
+
+            <!-- Social Links-->
+             <nav aria-label="social links">
+            <ul
+            data-testid="test-user-social-links">
+            <li><a href="https://x.com/ProfitPal10" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+            <li><a href="https://github.com/aderemi/Test-todo-item-card" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">Github</a></li>
+            <li><a href="https://www.linkedin.com/in/azeez-aderemi-08756524b" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hobbiess -->
+         <section>
+            <h3>Hobbies</h3>
+            <ul data-testid="test-user-hobbies">
+                <li>Coding</li>
+                <li>Reading</li>
+                <li>Gaming</li>
+            </ul>
+         </section>
+
+         <!-- Dislike -->
+          <section>
+          <h3>Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Slow internet</li>
+            <li>Bugs in code</li>
+            <li>Procastination</li>
+          </ul>
+          </section>
+    </article>
+    <script src="script.js"></script>
+</body>
+</html>
